@@ -1,0 +1,129 @@
+{
+  "lang": {
+    "code": "en",
+    "ogLocale": "en_US"
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "home": "TheApp — home",
+    "mainNav": "Main",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "newTab": "opens in a new tab"
+  },
+  "nav": {
+    "services": "Services",
+    "work": "Work",
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "cta": "Let’s talk"
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "discussProject": "Discuss your project"
+  },
+  "services": {
+    "ai": {
+      "name": "AI Solutions",
+      "short": "Customer assistants, knowledge bases and lead capture.",
+      "icon": "spark"
+    },
+    "automation": {
+      "name": "Business Automation",
+      "short": "CRM integrations, workflows, notifications and reporting.",
+      "icon": "flow"
+    },
+    "web": {
+      "name": "Web Development",
+      "short": "Landing pages, dashboards, portals and custom web apps.",
+      "icon": "browser"
+    },
+    "mobile": {
+      "name": "Mobile Development",
+      "short": "iOS and Android apps and MVPs, from first build to release.",
+      "icon": "phone"
+    }
+  },
+  "footer": {
+    "tagline": "Independent software and business automation studio.",
+    "servicesTitle": "Services",
+    "companyTitle": "Company",
+    "contactTitle": "Contact",
+    "email": "Email",
+    "rights": "All rights reserved."
+  },
+  "pages": {
+    "home": {
+      "title": "TheApp — Software development & business automation studio",
+      "description": "TheApp builds custom software, AI-powered solutions and business automation: web apps, mobile apps, CRM integrations and workflows built around your business.",
+      "eyebrow": "Independent software & automation studio",
+      "h1": "We build software that makes business better.",
+      "lead": "Custom software, AI-powered solutions and intelligent automation — built around your business.",
+      "ctaPrimary": "Discuss your project",
+      "ctaSecondary": "Explore services",
+      "servicesTitle": "Technology built around your business."
+    },
+    "ai": {
+      "title": "AI Solutions — assistants and knowledge search | TheApp",
+      "description": "AI assistants for your website and team: answers from approved knowledge, lead qualification and handoff to a person when it matters.",
+      "h1": "AI assistants that work with your business",
+      "lead": "Assistants that answer from your approved knowledge, qualify inquiries and hand off to your team when a person is needed."
+    },
+    "automation": {
+      "title": "Business Automation — CRM, workflows and reporting | TheApp",
+      "description": "Automate repetitive work: CRM integrations, data synchronization, alerts, reporting and order processing with clear error handling.",
+      "h1": "Make repetitive work run automatically",
+      "lead": "Connect the tools you already use so data moves on its own — with permissions, retries and logs you can trust."
+    },
+    "web": {
+      "title": "Web Development — dashboards, portals and web apps | TheApp",
+      "description": "Web software built for your workflow: landing pages, internal dashboards, client portals, admin systems and APIs.",
+      "h1": "Web software built for your workflow",
+      "lead": "From landing pages to internal dashboards and client portals — responsive, secure and easy to maintain."
+    },
+    "mobile": {
+      "title": "Mobile Development — iOS and Android apps | TheApp",
+      "description": "Native iOS and Android apps and MVPs: API integrations, App Store and Google Play release, and ongoing maintenance.",
+      "h1": "Mobile products built to ship",
+      "lead": "Native iOS and Android apps, from MVP to store release and the updates that follow."
+    },
+    "work": {
+      "title": "Work — team engineering experience | TheApp",
+      "description": "Products our team has engineered across healthcare, fintech, home services, education and mobility.",
+      "eyebrow": "Work",
+      "h1": "Team engineering experience",
+      "lead": "Products our team has engineered across healthcare, fintech, home services, education and mobility."
+    },
+    "about": {
+      "title": "About — how TheApp works | TheApp",
+      "description": "TheApp is an independent software and automation studio: senior engineering, direct communication and practical solutions.",
+      "eyebrow": "About",
+      "h1": "An independent studio for practical software",
+      "lead": "We combine more than a decade of engineering experience with AI-assisted development to build software that solves real business problems."
+    },
+    "contact": {
+      "title": "Contact — discuss your project | TheApp",
+      "description": "Tell us about your business and project. Reach TheApp by email or Telegram.",
+      "eyebrow": "Contact",
+      "h1": "Your next project starts here",
+      "lead": "Tell us about your business. We’ll explore the right solution together.",
+      "directTitle": "Reach us directly"
+    },
+    "privacy": {
+      "title": "Privacy Policy | TheApp",
+      "description": "How TheApp handles the information you share through this website.",
+      "eyebrow": "Privacy",
+      "h1": "Privacy Policy",
+      "lead": "How we handle the information you share through this website."
+    },
+    "notFound": {
+      "title": "Page not found | TheApp",
+      "description": "The page you are looking for does not exist.",
+      "h1": "Page not found",
+      "lead": "The page you are looking for doesn’t exist or has moved.",
+      "back": "Go to homepage"
+    }
+  }
+}
