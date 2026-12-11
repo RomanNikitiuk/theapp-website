@@ -2,6 +2,7 @@
 // returns HTML; headings get ids so sections can be labelled.
 import { esc, each, icon } from '../lib/html.mjs';
 import { config } from '../config.mjs';
+import { contactForm } from './contact-form.mjs';
 
 /** Section heading group. `level` lets nested blocks use h3. */
 export function sectionHead({ id, eyebrow, title, lead, center = false }) {
@@ -127,21 +128,23 @@ export function directContacts(t, { dark = false } = {}) {
 }
 
 /** Dark closing call to action, used at the end of most pages. */
-export function ctaBand(ctx, { id = 'cta', withContacts = false, trackLabel = 'cta_band' } = {}) {
+export function ctaBand(ctx, { id = 'cta', withForm = false, trackLabel = 'cta_band' } = {}) {
   const { t, href } = ctx;
   const headId = `${id}-title`;
   return `
 <section id="${id}" class="section section--cta" aria-labelledby="${headId}">
   <div class="container">
-    <div class="cta-band">
+    <div class="cta-band${withForm ? ' cta-band--form' : ''}">
       <div class="cta-copy">
         <h2 id="${headId}" class="h2">${esc(t('cta.title'))}</h2>
         <p class="lead">${esc(t('cta.lead'))}</p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="${href('contact')}" data-track="cta_click" data-track-label="${esc(trackLabel)}">${esc(t('common.discussProject'))}${icon('arrow', 18)}</a>
-        </div>
+        ${
+          withForm
+            ? `<div class="cta-contacts"><p class="cta-contacts-title">${esc(t('cta.direct'))}</p>${directContacts(t, { dark: true })}</div>`
+            : `<div class="btn-row"><a class="btn btn-primary" href="${href('contact')}" data-track="cta_click" data-track-label="${esc(trackLabel)}">${esc(t('common.discussProject'))}${icon('arrow', 18)}</a></div>`
+        }
       </div>
-      ${withContacts ? `<div class="cta-contacts"><p class="cta-contacts-title">${esc(t('cta.direct'))}</p>${directContacts(t, { dark: true })}</div>` : ''}
+      ${withForm ? contactForm(ctx) : ''}
     </div>
   </div>
 </section>`;

@@ -116,5 +116,5 @@ export function render(ctx) {
     </div>`,
   });
 
-  return [hero, services, outcomes, solutions, work, process, expertise, faqSection, ctaBand(ctx, { id: 'contact', withContacts: true, trackLabel: 'home_final' })].join('\n');
+  return [hero, services, outcomes, solutions, work, process, expertise, faqSection, ctaBand(ctx, { id: 'contact', withForm: true, trackLabel: 'home_final' })].join('\n');
 }

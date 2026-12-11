@@ -54,9 +54,27 @@ async function resolveFile(urlPath) {
 
 await runBuild();
 
+// Serverless functions in api/ run in-process, like on Vercel. Put
+// TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID in .env.local to test real delivery;
+// without them the form answers 503 not_configured.
+async function loadEnvFile(file) {
+  try {
+    const text = await readFile(join(ROOT, file), 'utf8');
+    for (const line of text.split('\n')) {
+      const m = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/);
+      if (m && process.env[m[1]] === undefined) process.env[m[1]] = m[2].replace(/^(['"])(.*)\1$/, '$2');
+    }
+  } catch {}
+}
+await loadEnvFile('.env.local');
+
 createServer(async (req, res) => {
   const url = new URL(req.url, `http://${req.headers.host}`);
   let path = url.pathname;
+  if (path === '/api/contact') {
+    const { default: handler } = await import('../api/contact.js');
+    return handler(req, res);
+  }
   if (path.length > 1 && path.endsWith('/')) {
     res.writeHead(308, { Location: path.slice(0, -1) + url.search });
     return res.end();
