@@ -167,3 +167,41 @@ test('sitemap lists every page with alternates; robots points to it', async () =
   const robots = await readFile(join(outDir, 'robots.txt'), 'utf8');
   assert.match(robots, new RegExp(`Sitemap: ${abs('/sitemap.xml').replace(/\./g, '\\.')}`));
 });
+
+test('home keeps the legacy one-page anchors', async () => {
+  const { pages } = await getSite();
+  for (const lang of config.langs) {
+    const home = pages.find((p) => p.id === 'home' && p.lang === lang);
+    for (const id of ['services', 'work', 'process', 'about', 'contact']) {
+      assert.ok(ids(home.html).has(id), `${home.path}: missing #${id}`);
+    }
+  }
+});
+
+test('demo and example content is clearly labelled as illustrative', async () => {
+  const { pages } = await getSite();
+  const dicts = {
+    en: JSON.parse(await readFile('src/i18n/en.json', 'utf8')),
+    uk: JSON.parse(await readFile('src/i18n/uk.json', 'utf8')),
+  };
+  for (const p of pages) {
+    const examples = (p.html.match(/class="card example/g) || []).length;
+    const labels = p.html.split(`<span class="badge">${dicts[p.lang].common.exampleLabel}</span>`).length - 1;
+    assert.equal(labels, examples, `${p.path}: every example card needs the label`);
+    if (p.id === 'home') {
+      assert.ok(examples >= 3, `${p.path}: expected example solutions`);
+      assert.match(p.html, /<figure class="hero-demo" aria-labelledby="demo-caption">/);
+      assert.ok(p.html.includes(`badge--demo">${dicts[p.lang].common.demoLabel}<`), `${p.path}: demo badge`);
+    }
+  }
+});
+
+test('experience cards always carry the "not our clients" note and no roles', async () => {
+  const { pages } = await getSite();
+  for (const p of pages) {
+    if (!p.html.includes('class="project-grid"')) continue;
+    assert.match(p.html, /<p class="note">/, `${p.path}: missing experience note`);
+    const grid = p.html.match(/<ul class="project-grid"[\s\S]*?<\/ul>/)[0];
+    assert.doesNotMatch(grid, /Team Lead|iOS Lead|Developer|Розробник|Тімлід|\b20\d\d\b/, `${p.path}: roles must not be shown`);
+  }
+});

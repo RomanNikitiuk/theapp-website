@@ -6,11 +6,11 @@ export const routes = [
   { id: 'ai', path: '/services/ai-solutions', page: 'service', service: 'ai' },
   { id: 'automation', path: '/services/automation', page: 'service', service: 'automation' },
   { id: 'web', path: '/services/web-development', page: 'service', service: 'web' },
-  { id: 'mobile', path: '/services/mobile-development', page: 'service', service: 'mobile' },
-  { id: 'work', path: '/work', page: 'simple' },
-  { id: 'about', path: '/about', page: 'simple' },
+  { id: 'mobile', path: '/services/mobile-development', page: 'service', service: 'mobile', showWork: true },
+  { id: 'work', path: '/work', page: 'work' },
+  { id: 'about', path: '/about', page: 'about' },
   { id: 'contact', path: '/contact', page: 'contact' },
-  { id: 'privacy', path: '/privacy', page: 'simple' },
+  { id: 'privacy', path: '/privacy', page: 'privacy' },
 ];
 
 export const serviceIds = ['ai', 'automation', 'web', 'mobile'];

@@ -22,29 +22,113 @@
   },
   "common": {
     "learnMore": "Learn more",
-    "discussProject": "Discuss your project"
+    "discussProject": "Discuss your project",
+    "exampleLabel": "Example solution",
+    "demoLabel": "Demo",
+    "seeAllWork": "See all experience",
+    "faqTitle": "Frequently asked questions"
   },
   "services": {
     "ai": {
       "name": "AI Solutions",
+      "benefit": "Answer customers instantly, around the clock.",
       "short": "Customer assistants, knowledge bases and lead capture.",
       "icon": "spark"
     },
     "automation": {
       "name": "Business Automation",
+      "benefit": "Stop copying data between tools.",
       "short": "CRM integrations, workflows, notifications and reporting.",
       "icon": "flow"
     },
     "web": {
       "name": "Web Development",
+      "benefit": "Software shaped around how your team works.",
       "short": "Landing pages, dashboards, portals and custom web apps.",
       "icon": "browser"
     },
     "mobile": {
       "name": "Mobile Development",
+      "benefit": "Native apps your customers enjoy using.",
       "short": "iOS and Android apps and MVPs, from first build to release.",
       "icon": "phone"
     }
+  },
+  "demo": {
+    "caption": "Illustrative demo with sample data: a website assistant answering a customer, an automated lead workflow from new lead to CRM, AI processing and team notification, and a weekly dashboard.",
+    "chatTitle": "Website assistant",
+    "chatStatus": "Answers from approved FAQ",
+    "messages": [
+      { "from": "user", "text": "Hi! Do you deliver on Saturdays?" },
+      { "from": "bot", "text": "Yes — Saturday deliveries run from 9:00 to 14:00. Would you like me to pass your request to the team?" },
+      { "from": "user", "text": "Yes, please. Tomorrow morning works." },
+      { "from": "bot", "text": "Done. A manager will confirm the time by email." }
+    ],
+    "flowTitle": "Lead workflow",
+    "flowStatus": "Running",
+    "flow": ["New lead", "CRM", "AI process", "Notify"],
+    "dashTitle": "This week",
+    "stats": [
+      { "value": "36", "label": "New inquiries" },
+      { "value": "21", "label": "Handled automatically" }
+    ]
+  },
+  "process": {
+    "eyebrow": "Process",
+    "title": "A clear process, from idea to launch",
+    "lead": "Every project moves through the same four stages, so you always know what happens next.",
+    "steps": [
+      { "title": "Discover", "text": "We define the problem, scope and constraints together." },
+      { "title": "Design", "text": "We agree on the solution and the acceptance criteria before building." },
+      { "title": "Build", "text": "We implement, test and demonstrate progress as we go." },
+      { "title": "Launch & support", "text": "We deploy, document the result and agree on maintenance." }
+    ]
+  },
+  "work": {
+    "note": "Experience our engineers gained on product teams. This is not a list of TheApp clients; product names belong to their owners.",
+    "projects": [
+      {
+        "name": "FieldComplete",
+        "tag": "Home services · US",
+        "text": "Job scheduling, dispatching, invoicing and crew tracking for field-service businesses.",
+        "tone": "violet"
+      },
+      {
+        "name": "Teleclinica",
+        "tag": "Healthcare · UA",
+        "text": "Online medicine platform with secure video consultations between patients and doctors.",
+        "tone": "blue"
+      },
+      {
+        "name": "Simbad",
+        "tag": "Education · Maritime",
+        "text": "Online learning platform for yacht skippers with lessons, quizzes and certification.",
+        "tone": "teal"
+      },
+      {
+        "name": "Pharmconnect & MedBook",
+        "tag": "Healthcare · UA",
+        "text": "Large-scale platforms for pharmaceutical representatives and doctors, with offline-first workflows.",
+        "tone": "rose"
+      },
+      {
+        "name": "Carrota & Exchanger",
+        "tag": "Fintech · Crypto · CY",
+        "text": "Multi-chain crypto wallet and exchange with a focus on speed and security.",
+        "tone": "amber"
+      },
+      {
+        "name": "Cardee",
+        "tag": "Mobility · SG",
+        "text": "Peer-to-peer car sharing app for Singapore with booking, payments and verification.",
+        "tone": "sky"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Your next project starts here.",
+    "lead": "Tell us about your business. We’ll explore the right solution together.",
+    "direct": "Or write to us directly"
   },
   "footer": {
     "tagline": "Independent software and business automation studio.",
@@ -63,45 +147,296 @@
       "lead": "Custom software, AI-powered solutions and intelligent automation — built around your business.",
       "ctaPrimary": "Discuss your project",
       "ctaSecondary": "Explore services",
-      "servicesTitle": "Technology built around your business."
+      "trustLabel": "Experience at a glance",
+      "trust": [
+        { "value": "10+", "label": "years of engineering experience" },
+        { "value": "20+", "label": "apps delivered" },
+        { "value": "US · EU · Asia", "label": "international product experience" }
+      ],
+      "servicesEyebrow": "Services",
+      "servicesTitle": "Technology built around your business.",
+      "servicesLead": "Four ways we help businesses serve customers better and spend less time on routine work.",
+      "outcomesEyebrow": "Outcomes",
+      "outcomesTitle": "Less manual work. More room to grow.",
+      "outcomesLead": "Practical software that removes routine work and gives your team a clearer picture.",
+      "outcomes": [
+        {
+          "icon": "bolt",
+          "title": "Respond to customers faster",
+          "text": "Assistants and automated replies answer common questions and route every inquiry to the right person."
+        },
+        {
+          "icon": "link",
+          "title": "Connect your tools and data",
+          "text": "Your website, CRM, spreadsheets and messengers exchange data automatically instead of by copy and paste."
+        },
+        {
+          "icon": "chart",
+          "title": "See what is happening in your business",
+          "text": "Dashboards and reports bring scattered records together, so decisions rest on current data."
+        }
+      ],
+      "examplesEyebrow": "Example solutions",
+      "examplesTitle": "What this can look like",
+      "examplesLead": "Illustrative scenarios of what we build. They are examples, not completed client projects.",
+      "examples": [
+        {
+          "title": "Website assistant",
+          "text": "An assistant on your website answers questions from an approved FAQ, collects contact details and hands complex requests to your team.",
+          "flow": ["Visitor asks", "Approved answer", "Handoff to team"],
+          "service": "ai"
+        },
+        {
+          "title": "Lead workflow",
+          "text": "Every form submission is checked, added to your CRM and announced to the right person in your team chat.",
+          "flow": ["Form submitted", "Record in CRM", "Team notified"],
+          "service": "automation"
+        },
+        {
+          "title": "Operations dashboard",
+          "text": "Orders, requests and statuses from several tools come together in one dashboard with reports your team can rely on.",
+          "flow": ["Your tools", "One dashboard", "Weekly report"],
+          "service": "web"
+        }
+      ],
+      "workEyebrow": "Experience",
+      "workTitle": "Selected team engineering experience",
+      "workLead": "Products our engineers have built and maintained across healthcare, fintech, home services, education and mobility.",
+      "expertiseEyebrow": "Expertise",
+      "expertiseTitle": "Engineering experience you work with directly",
+      "expertiseText": [
+        "You work directly with the engineers who build your product — no intermediaries and no handoffs between departments.",
+        "TheApp combines more than a decade of software engineering and technical leadership with AI-assisted development to deliver practical digital solutions."
+      ],
+      "expertiseList": [
+        "Swift, SwiftUI and UIKit",
+        "Kotlin and Jetpack Compose",
+        "REST, GraphQL and WebSocket APIs",
+        "App Store and Google Play releases",
+        "Git, CI and release pipelines",
+        "Technical leadership of product teams"
+      ],
+      "faq": [
+        {
+          "q": "What projects do you take on?",
+          "a": "Anything from a small automation or integration to custom web and mobile products. If it saves your team time or helps you serve customers better, we are happy to discuss it."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "It depends on the scope. After a short conversation about your goals and constraints, we prepare a quote for your specific project."
+        },
+        {
+          "q": "Can you integrate the tools we already use?",
+          "a": "In most cases, yes — as long as the service offers an API or another reliable way to exchange data. We check access and feasibility before committing to a solution."
+        },
+        {
+          "q": "Do you offer support after launch?",
+          "a": "Yes. Maintenance and support options are agreed separately, depending on what your product needs after release."
+        },
+        {
+          "q": "Can you work with international clients?",
+          "a": "Yes, depending on the project requirements. We communicate in English or Ukrainian."
+        }
+      ]
     },
     "ai": {
       "title": "AI Solutions — assistants and knowledge search | TheApp",
       "description": "AI assistants for your website and team: answers from approved knowledge, lead qualification and handoff to a person when it matters.",
       "h1": "AI assistants that work with your business",
-      "lead": "Assistants that answer from your approved knowledge, qualify inquiries and hand off to your team when a person is needed."
+      "lead": "Assistants that answer from your approved knowledge, qualify inquiries and hand off to your team when a person is needed.",
+      "problemsTitle": "Where an assistant helps",
+      "problems": [
+        { "title": "Repeated questions fill the day", "text": "Your team answers the same questions about prices, terms and availability again and again." },
+        { "title": "Inquiries arrive after hours", "text": "Customers write in the evening and at weekends, then wait until someone is back online." },
+        { "title": "Knowledge is scattered", "text": "Answers live in documents, chats and people’s heads, so they are hard to find and inconsistent." }
+      ],
+      "deliverablesTitle": "What we build",
+      "deliverables": [
+        "Customer-facing assistants for your website or messengers",
+        "Internal knowledge search across your documents",
+        "Lead qualification that collects the details your team needs",
+        "Handoff to a person with the full conversation attached",
+        "Tools to review conversations and update approved answers",
+        "Integrations with your CRM, help desk or team chat"
+      ],
+      "approachTitle": "Built to stay accurate and under your control",
+      "approachLead": "An assistant speaks for your business, so it is designed to be careful.",
+      "approach": [
+        { "icon": "shield", "title": "Approved knowledge only", "text": "The assistant answers from content you have reviewed, not from guesses." },
+        { "icon": "users", "title": "Human handoff", "text": "When a question is out of scope or sensitive, the conversation goes to your team." },
+        { "icon": "search", "title": "Monitoring and review", "text": "Conversations can be reviewed, so gaps in knowledge are found and fixed." },
+        { "icon": "lock", "title": "No high-stakes decisions", "text": "Assistants inform and route. Decisions about money, health or legal matters stay with people." }
+      ],
+      "examplesTitle": "Example scenarios",
+      "examples": [
+        { "title": "FAQ assistant for a service business", "text": "Answers questions about services, opening hours and booking, and collects callback requests." },
+        { "title": "Knowledge search for a support team", "text": "Staff ask questions in plain language and get answers with links to the source documents." },
+        { "title": "Lead qualification on a website", "text": "Asks a few clarifying questions, then sends a structured summary of the inquiry to your sales team." }
+      ],
+      "faq": [
+        { "q": "Which AI models do you use?", "a": "We choose a model for each project based on quality, cost and data requirements, and explain the trade-offs before we start." },
+        { "q": "Will the assistant make things up?", "a": "We limit it to approved knowledge, test it on real questions and make it hand off when it is not confident. No system is perfect, which is why monitoring is part of the work." },
+        { "q": "Where is our data processed?", "a": "That depends on the providers chosen for your project. We document the data flow and agree it with you before launch." }
+      ]
     },
     "automation": {
       "title": "Business Automation — CRM, workflows and reporting | TheApp",
       "description": "Automate repetitive work: CRM integrations, data synchronization, alerts, reporting and order processing with clear error handling.",
       "h1": "Make repetitive work run automatically",
-      "lead": "Connect the tools you already use so data moves on its own — with permissions, retries and logs you can trust."
+      "lead": "Connect the tools you already use so data moves on its own — with permissions, retries and logs you can trust.",
+      "problemsTitle": "Signs it is time to automate",
+      "problems": [
+        { "title": "Data is copied by hand", "text": "The same information is typed into a spreadsheet, a CRM and an invoice." },
+        { "title": "Requests slip through", "text": "Leads and orders wait in an inbox until someone happens to notice them." },
+        { "title": "Reports take hours", "text": "Someone spends part of every week collecting numbers from different tools." }
+      ],
+      "deliverablesTitle": "What we automate",
+      "deliverables": [
+        "CRM integrations and lead routing",
+        "Data synchronization between services",
+        "Alerts and notifications by email or in team chat",
+        "Scheduled reports and exports",
+        "Order and request processing workflows",
+        "Custom API integrations and webhooks"
+      ],
+      "approachTitle": "Automation you can rely on",
+      "approachLead": "When work runs on its own, it has to fail safely and leave a trace.",
+      "approach": [
+        { "icon": "lock", "title": "Minimal permissions", "text": "Each integration gets only the access it needs." },
+        { "icon": "refresh", "title": "Retries and error handling", "text": "Temporary failures are retried; persistent problems are reported instead of lost." },
+        { "icon": "search", "title": "Audit logs", "text": "Every automated action is logged, so you can see what happened and when." },
+        { "icon": "bell", "title": "Alerts for your team", "text": "When something needs attention, the right person is notified." }
+      ],
+      "examplesTitle": "Example scenarios",
+      "examples": [
+        { "title": "New lead to CRM", "text": "Form submissions are checked, added to the CRM and assigned to a manager, who gets a notification." },
+        { "title": "Order processing", "text": "A new order updates stock, creates an invoice and tells the customer what happens next." },
+        { "title": "Weekly report", "text": "Key numbers from several tools are collected and sent to the team every Monday morning." }
+      ],
+      "faq": [
+        { "q": "Do you use no-code tools or custom code?", "a": "Both. We use no-code platforms where they fit, and custom code where reliability, cost or flexibility require it." },
+        { "q": "What if a service we use changes its API?", "a": "Integrations are documented and monitored, and maintenance can be agreed so changes are handled quickly." },
+        { "q": "Can you automate a process that is not defined yet?", "a": "We start by mapping the process with you. Automating an unclear process usually makes it faster, not better." }
+      ]
     },
     "web": {
       "title": "Web Development — dashboards, portals and web apps | TheApp",
       "description": "Web software built for your workflow: landing pages, internal dashboards, client portals, admin systems and APIs.",
       "h1": "Web software built for your workflow",
-      "lead": "From landing pages to internal dashboards and client portals — responsive, secure and easy to maintain."
+      "lead": "From landing pages to internal dashboards and client portals — responsive, secure and easy to maintain.",
+      "problemsTitle": "Common challenges we solve",
+      "problems": [
+        { "title": "Spreadsheets have outgrown their job", "text": "Important processes depend on files that are easy to break and hard to share." },
+        { "title": "Off-the-shelf tools don’t fit", "text": "Generic software makes your team work around it instead of with it." },
+        { "title": "Customers lack self-service", "text": "Clients email or call for information they could see for themselves." }
+      ],
+      "deliverablesTitle": "What we build",
+      "deliverables": [
+        "Landing pages and marketing websites",
+        "Internal dashboards and admin panels",
+        "Client portals with secure sign-in",
+        "Back-office systems for orders, requests and records",
+        "APIs and integrations with your existing tools",
+        "Hosting, deployment and maintenance"
+      ],
+      "approachTitle": "How we build for the web",
+      "approachLead": "Software your team uses every day should be fast, safe and easy to change.",
+      "approach": [
+        { "icon": "browser", "title": "Responsive interfaces", "text": "Works on desktop, tablet and phone, with accessibility in mind." },
+        { "icon": "lock", "title": "Access control", "text": "Roles and permissions, so each person sees only what they should." },
+        { "icon": "code", "title": "Maintainable code", "text": "Clear structure, documentation and tests make future changes predictable." }
+      ],
+      "examplesTitle": "Example scenarios",
+      "examples": [
+        { "title": "Operations dashboard", "text": "Orders, requests and statuses from several sources in one place, with filters and exports." },
+        { "title": "Client portal", "text": "Customers sign in to see project status, documents and invoices." },
+        { "title": "Admin system", "text": "A simple back office to manage products, bookings or records without touching the database." }
+      ],
+      "faq": [
+        { "q": "Do you work on existing websites?", "a": "Yes. We can improve or rebuild an existing site, or add new functionality to it." },
+        { "q": "Which technologies do you use?", "a": "We choose a stack that suits the project and your team, preferring proven, well-supported technologies." },
+        { "q": "Who hosts the website?", "a": "We can set up hosting for you or deploy to your own infrastructure. Either way, you keep access and ownership." }
+      ]
     },
     "mobile": {
       "title": "Mobile Development — iOS and Android apps | TheApp",
       "description": "Native iOS and Android apps and MVPs: API integrations, App Store and Google Play release, and ongoing maintenance.",
       "h1": "Mobile products built to ship",
-      "lead": "Native iOS and Android apps, from MVP to store release and the updates that follow."
+      "lead": "Native iOS and Android apps, from MVP to store release and the updates that follow.",
+      "problemsTitle": "When a mobile app makes sense",
+      "problems": [
+        { "title": "Customers expect an app", "text": "Your service is used on the go, and a mobile website is not enough." },
+        { "title": "An idea needs validation", "text": "You need an MVP to test with real users before investing further." },
+        { "title": "An existing app needs care", "text": "Your app is outdated, unstable or waiting for new features." }
+      ],
+      "deliverablesTitle": "What we deliver",
+      "deliverables": [
+        "Native iOS apps in Swift and SwiftUI",
+        "Native Android apps in Kotlin and Jetpack Compose",
+        "MVPs to test ideas with real users",
+        "Integrations with your backend and third-party APIs",
+        "App Store and Google Play release",
+        "Maintenance, updates and new OS support"
+      ],
+      "approachTitle": "Built to ship",
+      "approachLead": "Mobile is where our team has the deepest experience.",
+      "approach": [
+        { "icon": "phone", "title": "Native first", "text": "Native apps feel at home on each platform and make full use of the device." },
+        { "icon": "rocket", "title": "Release experience", "text": "We prepare store submissions and handle review feedback, from first build to public release." },
+        { "icon": "wrench", "title": "Long-term maintenance", "text": "Apps need updates for new OS versions and devices — we plan for that from the start." }
+      ],
+      "examplesTitle": "Example scenarios",
+      "examples": [
+        { "title": "Booking app for a service business", "text": "Customers choose a service and time, pay and receive reminders." },
+        { "title": "App for a field team", "text": "Staff see their schedule, update job status and capture photos on site." },
+        { "title": "Companion app for an existing platform", "text": "Gives customers mobile access to the accounts and data they already have on your website." }
+      ],
+      "workTitle": "Mobile products our team has engineered",
+      "workLead": "Experience across healthcare, fintech, home services, education and mobility.",
+      "faq": [
+        { "q": "Native or cross-platform?", "a": "We specialize in native development. If a cross-platform approach fits your project better, we will tell you." },
+        { "q": "Can you take over an existing app?", "a": "Yes. We start with a code review, then agree on priorities for fixes and new features." },
+        { "q": "Do you help with App Store and Google Play review?", "a": "Yes. We prepare the submission and handle reviewer feedback during the review." }
+      ]
     },
     "work": {
       "title": "Work — team engineering experience | TheApp",
       "description": "Products our team has engineered across healthcare, fintech, home services, education and mobility.",
       "eyebrow": "Work",
       "h1": "Team engineering experience",
-      "lead": "Products our team has engineered across healthcare, fintech, home services, education and mobility."
+      "lead": "Products our team has engineered across healthcare, fintech, home services, education and mobility.",
+      "listTitle": "Products",
+      "bringsTitle": "What this experience brings to your project",
+      "brings": [
+        { "icon": "users", "title": "Apps with real users", "text": "Products used every day and released through the app stores." },
+        { "icon": "shield", "title": "Sensitive domains", "text": "Healthcare and fintech products, where privacy, security and reliability matter." },
+        { "icon": "refresh", "title": "Products that evolve", "text": "Long-running products with regular releases, not one-off builds." }
+      ]
     },
     "about": {
       "title": "About — how TheApp works | TheApp",
-      "description": "TheApp is an independent software and automation studio: senior engineering, direct communication and practical solutions.",
+      "description": "TheApp is an independent software and automation studio: experienced engineering, direct communication and practical solutions.",
       "eyebrow": "About",
       "h1": "An independent studio for practical software",
-      "lead": "We combine more than a decade of engineering experience with AI-assisted development to build software that solves real business problems."
+      "lead": "We combine more than a decade of engineering experience with AI-assisted development to build software that solves real business problems.",
+      "principlesTitle": "How we work",
+      "principles": [
+        { "icon": "message", "title": "Direct communication", "text": "You talk to the engineers building your product, not to intermediaries." },
+        { "icon": "search", "title": "Problem first", "text": "We start from the business problem and suggest the simplest solution that solves it." },
+        { "icon": "shield", "title": "Careful engineering", "text": "Code review, documentation and careful releases are part of every project." },
+        { "icon": "wrench", "title": "Built to last", "text": "We build software that is easy to maintain, extend and hand over." }
+      ],
+      "expertiseTitle": "Expertise",
+      "expertiseLead": "More than a decade of building and shipping software, now applied to AI and automation as well.",
+      "expertise": [
+        { "k": "Mobile", "v": "Swift, SwiftUI, UIKit, Kotlin, Jetpack Compose" },
+        { "k": "APIs and integrations", "v": "REST, GraphQL, WebSocket" },
+        { "k": "Release", "v": "App Store, Google Play, CI pipelines" },
+        { "k": "Leadership", "v": "Technical leadership of product teams, mentoring developers" },
+        { "k": "Way of working", "v": "AI-assisted development" }
+      ],
+      "domainsTitle": "Industries we know",
+      "domains": ["Healthcare", "Fintech", "Home services", "Education", "Mobility"]
     },
     "contact": {
       "title": "Contact — discuss your project | TheApp",
@@ -109,14 +444,75 @@
       "eyebrow": "Contact",
       "h1": "Your next project starts here",
       "lead": "Tell us about your business. We’ll explore the right solution together.",
-      "directTitle": "Reach us directly"
+      "directTitle": "Reach us directly",
+      "nextTitle": "What happens next",
+      "next": [
+        { "title": "You send a short brief", "text": "A few sentences about your business and what you want to improve are enough." },
+        { "title": "We review it and reply", "text": "We come back with clarifying questions and suggest a time to talk." },
+        { "title": "We agree on a plan", "text": "Together we define the scope, priorities and next step — with no obligation." }
+      ]
     },
     "privacy": {
       "title": "Privacy Policy | TheApp",
       "description": "How TheApp handles the information you share through this website.",
       "eyebrow": "Privacy",
       "h1": "Privacy Policy",
-      "lead": "How we handle the information you share through this website."
+      "lead": "How we handle the information you share through this website.",
+      "updated": "Last updated: 11 December 2026",
+      "sections": [
+        {
+          "title": "Who we are",
+          "body": [
+            "This website is operated by TheApp, an independent software development and business automation studio. For any question about your data, write to roman.nikitiuk@gmail.com."
+          ]
+        },
+        {
+          "title": "What we collect",
+          "body": ["We collect only what is needed to answer your inquiry and run this website:"],
+          "list": [
+            "Inquiry details you send through the contact form: name, email, company, the service you are interested in, budget range and project description.",
+            "Messages you send us directly by email or Telegram.",
+            "Technical data processed by our hosting provider when you visit the site, such as IP address, browser type and the pages requested, in server logs."
+          ]
+        },
+        {
+          "title": "Cookies and local storage",
+          "body": [
+            "We do not use cookies, analytics or advertising trackers. Your browser’s local storage keeps two functional values: your language choice and whether you have visited before, so the site does not switch language unexpectedly. You can clear them in your browser at any time."
+          ]
+        },
+        {
+          "title": "How we use your information",
+          "body": [
+            "We use inquiry details only to reply to you, discuss a potential project and prepare a proposal. We do not sell your data or use it for advertising."
+          ]
+        },
+        {
+          "title": "Service providers",
+          "body": ["We rely on these providers to run the website:"],
+          "list": [
+            "Vercel — hosts the website and processes contact form submissions.",
+            "Telegram — delivers contact form submissions to our team.",
+            "Google Fonts — serves the Inter typeface; your browser connects to Google’s servers, which receive your IP address."
+          ]
+        },
+        {
+          "title": "How long we keep data",
+          "body": [
+            "We keep inquiry messages for as long as needed to respond and continue the conversation, and delete them on request."
+          ]
+        },
+        {
+          "title": "Your rights",
+          "body": [
+            "You can ask us to access, correct or delete your personal data, or object to its processing, by writing to roman.nikitiuk@gmail.com. You may also have the right to complain to a data protection authority."
+          ]
+        },
+        {
+          "title": "Changes to this policy",
+          "body": ["We will update this page if the way we handle data changes. The date above shows the latest revision."]
+        }
+      ]
     },
     "notFound": {
       "title": "Page not found | TheApp",
